@@ -1,0 +1,23 @@
+{
+ "date": "30.11.2026",
+ "items": [
+  {
+   "title": "Jensen Huang Kongressga çaqirildi",
+   "body": "Nvidia rahbari bu hafta Kongressda guvohlik beradi. Qonunçilar Xitoy AI çiplarini qanday qölga kiritganini söraşmoqçi.",
+   "source": "Washington Post",
+   "icon": "chip"
+  },
+  {
+   "title": "Black Fridayda AI trafigi ikki barobar",
+   "body": "AI çatbotlar orqali dökonlarga kelişlar ikki barobar oşdi, ularning konversiyasi 68% yuqori böldi. Onlayn savdo 13,1 mlrd dollarga yetdi.",
+   "source": "Adobe",
+   "icon": "money"
+  },
+  {
+   "title": "Hindistonlik Rocket startapi yopilmoqda",
+   "body": "Lovable va Replitga raqobatçi Rocket.new 50 mln dollarlik investitsiya raundi barbod bölgaç faoliyatini töxtatmoqda.",
+   "source": "TechCrunch",
+   "icon": "code"
+  }
+ ]
+}
