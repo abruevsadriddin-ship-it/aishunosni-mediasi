@@ -1,0 +1,23 @@
+{
+ "date": "01.12.2026",
+ "items": [
+  {
+   "title": "Anthropic yangi modelni keçiktirdi",
+   "body": "Anthropic keyingi modelini öqitişni kamida olti haftaga surdi. Dario Amodei kuçli AI rivojini sekinlatuvçi qonunlar taklif qildi.",
+   "source": "TechCrunch",
+   "icon": "shield"
+  },
+  {
+   "title": "OpenAI AI aqliga çegara istaydi",
+   "body": "Altman va Brockman superintellektni bosqiçma-bosqiç çeklaşni taklif qildi. Ammo aniq qoidalar körsatilmadi.",
+   "source": "TechCrunch",
+   "icon": "robot"
+  },
+  {
+   "title": "Cursor endi Grok Build deb ataladi",
+   "body": "SpaceX tarkibidagi Cursor kod muharriri Grok Build nomini oldi. Yangi agentlar oynasi uç barobar tezroq işlaydi.",
+   "source": "Startup Fortune",
+   "icon": "code"
+  }
+ ]
+}
