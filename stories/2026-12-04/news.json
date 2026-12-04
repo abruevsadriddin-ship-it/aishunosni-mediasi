@@ -1,5 +1,28 @@
-{"date": "04.12.2026", "items": [
-{"title": "Cognition qiymati 78 mlrd $ga yetdi", "body": "Devin AI dasturçisini yaratgan Cognition startapi baholanişi atigi uç oyda 48 mlrd dollardan 78 mlrd dollarga çiqdi.", "source": "TechCrunch", "icon": "money"},
-{"title": "Tramp Nvidia tergovini qöllab-quvvatladi", "body": "Donald Tramp Kongressning Nvidia faoliyati böyiça tergoviga rozilik berdi. Kompaniya çiplari Xitoyga noqonuniy yuborilganlikda gumon qilinmoqda.", "source": "TechCrunch", "icon": "chip"},
-{"title": "Claude 48 ta ilmiy işdan 28 tasini yeçdi", "body": "Berkeley testida AI agentlarga 48 ta ilmiy maqola kodini yaxşilaş topşirildi. Claude Opus 5.5 ulardan 28 tasida muvaffaqiyatli böldi.", "source": "Berkeley BAIR", "icon": "robot"}
-]}
+{
+ "date": "04.12.2026",
+ "items": [
+  {
+   "title": "Cognition qiymati 78 mlrd $ga yetdi",
+   "body": "Devin AI dasturçisini yaratgan Cognition startapi baholanişi atigi uç oyda 48 mlrd dollardan 78 mlrd dollarga çiqdi.",
+   "source": "TechCrunch",
+   "icon": "money",
+   "hero": "$78 mlrd",
+   "tag": "INVESTITSIYA"
+  },
+  {
+   "title": "Tramp Nvidia tergovini qöllab-quvvatladi",
+   "body": "Donald Tramp Kongressning Nvidia faoliyati böyiça tergoviga rozilik berdi. Kompaniya çiplari Xitoyga noqonuniy yuborilganlikda gumon qilinmoqda.",
+   "source": "TechCrunch",
+   "icon": "chip",
+   "tag": "SIYOSAT"
+  },
+  {
+   "title": "Claude 48 ta ilmiy işdan 28 tasini yeçdi",
+   "body": "Berkeley testida AI agentlarga 48 ta ilmiy maqola kodini yaxşilaş topşirildi. Claude Opus 5.5 ulardan 28 tasida muvaffaqiyatli böldi.",
+   "source": "Berkeley BAIR",
+   "icon": "robot",
+   "hero": "28/48",
+   "tag": "TADQIQOT"
+  }
+ ]
+}
