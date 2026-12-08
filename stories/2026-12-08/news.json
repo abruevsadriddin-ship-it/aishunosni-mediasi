@@ -1,5 +1,28 @@
-{"date": "08.12.2026", "items": [
-{"title": "Amodei: Xitoysiz pauza bölmaydi", "body": "Anthropic rahbari AI rivojini faqat Xitoy ham qatnaşgan, tekşiriladigan global pauza bölsa töxtatiş mumkinligini, ammo bunga imkon juda kamligini aytdi.", "source": "Fox News", "icon": "globe"},
-{"title": "Cohere Transcribe 2 modelini çiqardi", "body": "Kompaniya nutqni matnga aylantiruvçi oçiq modelning yangi versiyasini va oddiy qurilmalarda işlaydigan 450 mln parametrli Nano modelini taqdim etdi.", "source": "TechCrunch", "icon": "chat"},
-{"title": "Viktor startapi 2 mlrd $ baholandi", "body": "AI xodim yaratuvçi Polşa startapi Viktor DST Global boşçiligida 100 mln $ investitsiya yiğdi.", "source": "Tech.eu", "icon": "money"}
-]}
+{
+"date": "08.12.2026",
+"items": [
+{
+"title": "Amodei: Xitoysiz pauza bölmaydi",
+"body": "Anthropic rahbari AI rivojini faqat Xitoy ham qatnaşgan, tekşiriladigan global pauza bölsa töxtatiş mumkinligini, ammo bunga imkon juda kamligini aytdi.",
+"source": "Fox News",
+"icon": "globe",
+"tag": "SIYOSAT"
+},
+{
+"title": "Cohere Transcribe 2 modelini çiqardi",
+"body": "Nutqni matnga aylantiruvçi oçiq model yangilandi. 450 mln parametrli Nano versiyasi oddiy qurilmalarda işlaydi.",
+"source": "TechCrunch",
+"icon": "chat",
+"tag": "YANGI MODEL",
+"hero": "450M"
+},
+{
+"title": "Viktor startapiga 100 mln $ kiritildi",
+"body": "AI xodim yaratuvçi Polşa startapi DST Global boşçiligidagi raundda 2 mlrd $ baho oldi.",
+"source": "Tech.eu",
+"icon": "money",
+"tag": "INVESTITSIYA",
+"hero": "$2 mlrd"
+}
+]
+}
