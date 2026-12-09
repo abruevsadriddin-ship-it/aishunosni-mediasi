@@ -1,0 +1,23 @@
+{
+ "date": "09.12.2026",
+ "items": [
+  {
+   "title": "Google Nano Banana 3 modelini çiqardi",
+   "body": "Yangi rasm modeli tasvirni qatlamlarga ajratadi va alohida obyektni tahrirlaydi. Gemini ilovasi va Google Qidiruvda mavjud.",
+   "source": "TechCrunch",
+   "icon": "eye"
+  },
+  {
+   "title": "Microsoft AI qonunini talab qildi",
+   "body": "Brad Smith Kongressni 2027-yil birinçi yarmida AI xavfsizlik qonunini qabul qilişga çaqirdi. Hukumat xavfli modelni töxtata olişi kerak.",
+   "source": "Microsoft",
+   "icon": "shield"
+  },
+  {
+   "title": "NYT Grok uçun SpaceXni sudga berdi",
+   "body": "Gazeta Grok uning millionlab maqolalarida ruxsatsiz öqitilganini da'vo qilib, milliardlab dollar talab qilmoqda.",
+   "source": "The Daily Beast",
+   "icon": "chat"
+  }
+ ]
+}
