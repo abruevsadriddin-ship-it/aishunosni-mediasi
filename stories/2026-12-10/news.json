@@ -1,0 +1,23 @@
+{
+ "date": "10.12.2026",
+ "items": [
+  {
+   "title": "Canva Cora AI yordamçisini çiqardi",
+   "body": "Yangi assistent poster, sayt, jadval va taqdimot yaratadi. Kompaniya AI xarajatlari 90% kamayişini aytdi.",
+   "source": "TechCrunch",
+   "icon": "robot"
+  },
+  {
+   "title": "Alibaba 45 soniyalik video modeli",
+   "body": "HappyWan bir urinişda ovozli 45 soniyalik video yaratadi va 70 tagaça rasm, video hamda audio namunani qabul qiladi.",
+   "source": "The Next Web",
+   "icon": "eye"
+  },
+  {
+   "title": "AI debatçilardan yaxşiroq işontirdi",
+   "body": "Britaniya AI Xavfsizlik Instituti tadqiqotida 10 daqiqalik AI suhbati petitsiyaga imzo çekişni 21% dan 40% gaça oşirdi.",
+   "source": "AI Security Institute",
+   "icon": "chat"
+  }
+ ]
+}
