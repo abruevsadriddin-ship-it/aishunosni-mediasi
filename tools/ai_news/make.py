@@ -100,7 +100,23 @@ def card(item, i, n, date, out):
     im.save(out, quality=94)
 
 if __name__ == '__main__':
-    data = json.load(open(sys.argv[1])); outdir = sys.argv[2]; os.makedirs(outdir, exist_ok=True)
+    # Default: the design changes every day (7 designs, see styles.py); never the same two days in a row.
+    # Options: --style NAME (paper|split|terminal|poster|glass|swiss|night) to force one, --classic for the old dark design.
+    args = sys.argv[1:]
+    force = args[args.index('--style') + 1] if '--style' in args else None
+    classic = '--classic' in args
+    pos = [a for k, a in enumerate(args) if not a.startswith('--') and (k == 0 or args[k - 1] != '--style')]
+    data = json.load(open(pos[0])); outdir = pos[1]; os.makedirs(outdir, exist_ok=True)
+    n = len(data['items'])
+    if classic:
+        for i, it in enumerate(data['items']):
+            card(it, i, n, data['date'], os.path.join(outdir, f'news_{i + 1}.jpg'))
+        print('ok', n, 'style=classic'); sys.exit()
+    sys.path.insert(0, HERE)
+    import styles
+    name, fn, pal = styles.pick(data['date'])
+    if force: name, fn = force, dict(styles.STYLES)[force]
     for i, it in enumerate(data['items']):
-        card(it, i, len(data['items']), data['date'], os.path.join(outdir, f'news_{i + 1}.jpg'))
-    print('ok', len(data['items']))
+        it.setdefault('icon', 'robot')
+        fn(it, i, n, data['date'], pal, icon).convert('RGB').save(os.path.join(outdir, f'news_{i + 1}.jpg'), quality=94)
+    print('ok', n, 'style=' + name)
